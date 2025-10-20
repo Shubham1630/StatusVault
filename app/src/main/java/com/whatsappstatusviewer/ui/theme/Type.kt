@@ -1,4 +1,4 @@
-package com.example.whatsappstatussaver.ui.theme
+package com.whatsappstatusviewer.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
