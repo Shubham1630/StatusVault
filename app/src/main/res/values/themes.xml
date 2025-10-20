@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.WhatsAppStatusSaver" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Simple base theme; Compose applies Material3 in code. -->
+    <style name="Theme.StatusViewer" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
