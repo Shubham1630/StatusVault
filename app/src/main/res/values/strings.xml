@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">WhatsAppStatusSaver</string>
+    <string name="app_name">Status Viewer</string>
+    <string name="grant_access">Grant access</string>
+    <string name="grant_storage">Grant storage</string>
+    <string name="no_statuses">No statuses found</string>
+    <string name="open_whatsapp_statuses_folder">Grant access to WhatsApp Statuses folder</string>
+    <string name="tap_to_grant_access">Tap to pick the WhatsApp Statuses folder</string>
+    <string name="request_storage_permission">This Android version needs storage permission</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="refresh">Refresh</string>
+    <string name="back">Back</string>
 </resources>
